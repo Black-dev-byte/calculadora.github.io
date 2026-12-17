@@ -1,0 +1,88 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LUMEN CALC - Calculadora Científica</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>✦ LUMEN CALC</h1>
+    <p>Calculadora científica inteligente</p>
+</header>
+
+<div class="contenedor">
+
+    <section class="calculadora">
+
+        <div class="pantalla">
+            <div id="operacion">Sistema preparado</div>
+            <div id="resultado">0</div>
+        </div>
+
+        <div class="botones">
+
+            <button class="funcion" onclick="funcion('sin')">sin</button>
+            <button class="funcion" onclick="funcion('cos')">cos</button>
+            <button class="funcion" onclick="funcion('tan')">tan</button>
+            <button class="funcion" onclick="funcion('sqrt')">√</button>
+            <button class="limpiar" onclick="limpiar()">AC</button>
+
+            <button class="funcion" onclick="funcion('log')">log</button>
+            <button class="funcion" onclick="funcion('ln')">ln</button>
+            <button class="funcion" onclick="agregar('(')">(</button>
+            <button class="funcion" onclick="agregar(')')">)</button>
+            <button onclick="borrar()">⌫</button>
+
+            <button onclick="agregar('7')">7</button>
+            <button onclick="agregar('8')">8</button>
+            <button onclick="agregar('9')">9</button>
+            <button class="operador" onclick="agregar('/')">÷</button>
+            <button class="funcion" onclick="agregar('%')">%</button>
+
+            <button onclick="agregar('4')">4</button>
+            <button onclick="agregar('5')">5</button>
+            <button onclick="agregar('6')">6</button>
+            <button class="operador" onclick="agregar('*')">×</button>
+            <button class="funcion" onclick="agregar('**2')">x²</button>
+
+            <button onclick="agregar('1')">1</button>
+            <button onclick="agregar('2')">2</button>
+            <button onclick="agregar('3')">3</button>
+            <button class="operador" onclick="agregar('-')">−</button>
+            <button class="funcion" onclick="agregar('**')">xʸ</button>
+
+            <button onclick="agregar('0')">0</button>
+            <button onclick="agregar('.')">.</button>
+            <button class="operador" onclick="agregar('+')">+</button>
+            <button class="igual" onclick="calcular()">=</button>
+            <button class="funcion" onclick="agregar('Math.PI')">π</button>
+
+        </div>
+    </section>
+
+    <aside class="historial">
+        <h3>◈ Historial</h3>
+        <ul id="lista">
+            <li>Sin operaciones</li>
+        </ul>
+
+        <button id="borrarHistorial" onclick="limpiarHistorial()">
+            Borrar historial
+        </button>
+    </aside>
+
+</div>
+
+<footer>
+    LUMEN CALC © 2026 | Proyecto HTML5, CSS3 y JavaScript
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>

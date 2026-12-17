@@ -1,0 +1,158 @@
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #062046, #084fa5);
+    color: white;
+    min-height: 100vh;
+    padding: 25px;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+header h1 {
+    color: #36e0d0;
+    font-size: 32px;
+    letter-spacing: 4px;
+}
+
+header p {
+    color: #9eb7d0;
+    margin-top: 8px;
+}
+
+.contenedor {
+    max-width: 850px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1fr 230px;
+    gap: 20px;
+}
+
+.calculadora, .historial {
+    background: #10243a;
+    padding: 20px;
+    border-radius: 18px;
+    border: 1px solid #24506b;
+    box-shadow: 0 10px 35px #0006;
+}
+
+.pantalla {
+    background: #061321;
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 15px;
+    text-align: right;
+    min-height: 100px;
+    overflow: hidden;
+}
+
+#operacion {
+    color: #8ca9bd;
+    font-size: 14px;
+    min-height: 20px;
+}
+
+#resultado {
+    color: #36e0d0;
+    font-size: 34px;
+    margin-top: 12px;
+    overflow-wrap: anywhere;
+}
+
+.botones {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 9px;
+}
+
+button {
+    padding: 17px 5px;
+    border: none;
+    border-radius: 9px;
+    background: #1c3853;
+    color: white;
+    font-size: 17px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    background: #28718a;
+    transform: translateY(-2px);
+}
+
+.funcion {
+    color: #36e0d0;
+}
+
+.operador {
+    background: #24506b;
+}
+
+.limpiar {
+    background: #a23e53;
+}
+
+.igual {
+    background: #00a99b;
+    font-weight: bold;
+}
+
+.historial h3 {
+    color: #36e0d0;
+    margin-bottom: 15px;
+}
+
+#lista {
+    list-style: none;
+    font-size: 13px;
+    color: #c3d6e5;
+}
+
+#lista li {
+    padding: 10px 3px;
+    border-bottom: 1px solid #29445d;
+    cursor: pointer;
+    overflow-wrap: anywhere;
+}
+
+#lista li:hover {
+    color: #36e0d0;
+}
+
+#borrarHistorial {
+    width: 100%;
+    margin-top: 15px;
+    background: #ac1233;
+    font-size: 13px;
+}
+
+footer {
+    text-align: center;
+    color: #0b5999;
+    margin-top: 30px;
+    font-size: 12px;
+}
+
+@media (max-width: 650px) {
+    .contenedor {
+        grid-template-columns: 1fr;
+    }
+
+    body {
+        padding: 12px;
+    }
+
+    button {
+        padding: 15px 3px;
+    }
+}
